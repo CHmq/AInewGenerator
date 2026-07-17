@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "node-json-db": "^2.6.0",
+    "sqlite3": "^6.0.1"
+  }
+}
